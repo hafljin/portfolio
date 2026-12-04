@@ -2,7 +2,7 @@ import { Project, Profile, Service, PricingPlan, ProjectCategory } from '../type
 import avatarImage from '../assets/myphoto.png';
 
 export const profile: Profile = {
-  name: "Osawaru",
+  name: "Nemoto",
   title: "LP制作・AI自動化・業務効率化",
   bio: "事業の魅力が伝わるLPと、日々の手作業を整えるAI活用・業務ツールを設計・実装します。要件整理から公開・運用まで、エンジニアとして一貫して伴走します。",
   location: "Tokyo, Japan",

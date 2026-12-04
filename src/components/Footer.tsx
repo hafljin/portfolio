@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
         <div className="text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Code2 className="w-6 h-6 text-business.accent" />
-            <span className="text-xl font-bold text-business.accent">Osawaruのポートフォリオ</span>
+            <span className="text-xl font-bold text-business.accent">Nemotoのポートフォリオ</span>
           </div>
           <p className="text-business.light/80 mb-6">
             <span className="text-business.light">お店・会社のWeb制作、業務効率化でお手伝いします</span>
@@ -16,7 +16,7 @@ const Footer: React.FC = () => {
           <div className="flex items-center justify-center gap-2 text-sm text-business.light/70">
             <span className="text-business.accent">制作:</span>
             <Heart className="w-4 h-4 text-business.accent fill-current" />
-            <span className="text-business.accent">Osawaruのポートフォリオ</span>
+            <span className="text-business.accent">Nemotoのポートフォリオ</span>
             <span className="mx-2 text-business.accent">•</span>
             <span className="text-business.accent">{new Date().getFullYear()}</span>
           </div>

@@ -26,7 +26,7 @@ const PortfolioPage: React.FC = () => {
         <div className="w-full mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex items-center justify-between gap-3 py-3 sm:py-4">
             <button onClick={() => setActiveTab('intro')} className="hidden sm:flex items-baseline gap-2 text-left" aria-label="トップへ戻る">
-              <span className="font-display text-base tracking-[0.16em] text-[#f5f1e8]">OSAWARU</span>
+              <span className="font-display text-base tracking-[0.16em] text-[#f5f1e8]">NEMOTO</span>
               <span className="text-[9px] tracking-[0.18em] text-[#d3b985]">PORTFOLIO</span>
             </button>
             <div className="flex items-center justify-center gap-1 sm:gap-3 mx-auto sm:mx-0">
